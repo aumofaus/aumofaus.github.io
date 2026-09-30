@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Política de privacidad de la app Android Pro Chromatic Tuner / Privacy policy for the Pro Chromatic Tuner Android app.">
+<title>Pro Chromatic Tuner Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  /* Layout: single readable column, a quiet header strip echoing the tuner's centre line, ES then EN. */
+  :root {
+    --bg: #f6f8f5;
+    --surface: #ffffff;
+    --fg: #1a1f1b;
+    --muted: #5b665d;
+    --line: #dde3dc;
+    --accent: #2f8a1e;
+    --accent-soft: #e6f4e1;
+    --display: "Sora", "Segoe UI", system-ui, sans-serif;
+    --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1114; --surface: #161b20; --fg: #e7ece6; --muted: #9aa69b;
+      --line: #273029; --accent: #6ee552; --accent-soft: #17281a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1114; --surface: #161b20; --fg: #e7ece6; --muted: #9aa69b;
+    --line: #273029; --accent: #6ee552; --accent-soft: #17281a; color-scheme: dark;
+  }
+
+  body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.65; }
+  .wrap { max-width: 44rem; margin: 0 auto; padding-inline: 20px; padding-block: 40px 64px; }
+
+  header { display: grid; gap: 14px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+  .mark { display: flex; align-items: center; gap: 12px; }
+  .dial { width: 44px; height: 44px; border-radius: 12px; background: var(--fg); display: grid; place-items: center; flex: none; }
+  .dial span { width: 3px; height: 24px; border-radius: 2px; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+  .app { font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: .02em; color: var(--muted); }
+  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.15; margin: 0; text-wrap: balance; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0; }
+  nav.lang { display: flex; gap: 8px; flex-wrap: wrap; }
+  nav.lang a { font-family: var(--display); font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; background: var(--surface); }
+  nav.lang a:hover, nav.lang a:focus-visible { border-color: var(--accent); outline: none; }
+
+  section.lang-block { padding-top: 36px; display: grid; gap: 4px; }
+  h2 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; margin: 28px 0 4px; text-wrap: balance; }
+  h2 small { font-weight: 500; color: var(--muted); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; display: block; margin-bottom: 2px; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; margin: 0 0 12px; }
+  a { color: var(--accent); }
+  .summary { background: var(--accent-soft); border-radius: 14px; padding: 18px 20px; margin-top: 8px; }
+  .summary p { margin: 0; }
+  .contact { font-family: var(--display); font-size: 15px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .contact code { font-family: var(--display); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; user-select: all; overflow-wrap: anywhere; }
+  .contact button { font: inherit; font-size: 13px; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 8px; padding: 4px 10px; }
+  .contact button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark"><div class="dial" aria-hidden="true"><span></span></div><div class="app">Pro Chromatic Tuner · Android</div></div>
+    <h1>Política de privacidad</h1>
+    <p class="meta">Última actualización: 30 de septiembre de 2026 · Privacy Policy in English below</p>
+    <nav class="lang" aria-label="Idioma / Language"><a href="#es">Español</a><a href="#en">English</a></nav>
+  </header>
+
+  <section class="lang-block" id="es" lang="es">
+    <div class="summary"><p><strong>En resumen:</strong> el afinador escucha el micrófono solo para detectar la nota y nunca graba ni envía tu audio. La app no tiene cuentas ni recoge tus datos personales. Los anuncios los sirve Google AdMob, que puede usar datos del dispositivo según tu consentimiento. Si compras la versión sin anuncios, el pago lo gestiona Google Play.</p></div>
+
+    <h2><small>1</small>Quién es el responsable</h2>
+    <p>Esta política se aplica a la app Android <strong>Pro Chromatic Tuner</strong> (en adelante, "la app"), publicada por su desarrollador independiente. Para cualquier consulta sobre privacidad puedes escribir a:</p>
+    <p class="contact"><code id="mail-es">ausiasmf@gmail.com</code><button type="button" data-copy="mail-es">Copiar</button></p>
+
+    <h2><small>2</small>Micrófono</h2>
+    <p>La app pide permiso para usar el micrófono porque lo necesita para afinar. El sonido se analiza en tiempo real y solo dentro de tu móvil para calcular la frecuencia y la nota. <strong>El audio no se graba, no se guarda y no se envía</strong> a ningún servidor, ni nuestro ni de terceros. Puedes retirar el permiso cuando quieras en los ajustes de Android.</p>
+
+    <h2><small>3</small>Datos que guarda la app en tu móvil</h2>
+    <p>La app guarda en tu propio dispositivo tus preferencias: el modo de visualización (brújula o camino), la referencia del La4, el margen en Hz, el tipo de nombres de nota y si has comprado la versión sin anuncios. Estos datos no salen de tu móvil y se borran al desinstalar la app.</p>
+
+    <h2><small>4</small>Publicidad (Google AdMob)</h2>
+    <p>La versión gratuita muestra anuncios de <strong>Google AdMob</strong>, un servicio de Google LLC. Para mostrar y medir los anuncios y prevenir el fraude, el SDK de Google puede recoger datos como el identificador de publicidad del dispositivo, la dirección IP, la ubicación aproximada, el modelo del móvil y las interacciones con los anuncios.</p>
+    <ul>
+      <li>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, la app te pide el consentimiento la primera vez que la abres, mediante la herramienta de consentimiento de Google. Sin tu consentimiento solo se muestran anuncios no personalizados o limitados.</li>
+      <li>Puedes cambiar tu decisión en cualquier momento desde <strong>Ajustes → Privacidad y anuncios</strong> dentro de la app.</li>
+      <li>También puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android (Google → Anuncios).</li>
+    </ul>
+    <p>Más información en <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google la información de las apps que usan sus servicios</a> y en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a>.</p>
+
+    <h2><small>5</small>Compra "Quitar anuncios"</h2>
+    <p>La compra se realiza a través de <strong>Google Play</strong>, que gestiona el pago. Nosotros no recibimos ni guardamos los datos de tu tarjeta ni de tu cuenta de pago: la app solo recibe de Google la confirmación de que la compra existe, para quitar los anuncios.</p>
+
+    <h2><small>6</small>Lo que no hacemos</h2>
+    <p>La app no tiene registro ni cuentas de usuario, no accede a tus contactos, fotos, archivos ni ubicación precisa, y no vende datos personales a nadie.</p>
+
+    <h2><small>7</small>Menores</h2>
+    <p>La app no está dirigida a menores de 13 años y no recoge conscientemente datos de ellos.</p>
+
+    <h2><small>8</small>Tus derechos</h2>
+    <p>Según el Reglamento General de Protección de Datos (RGPD), tienes derecho a acceder, rectificar, suprimir y oponerte al tratamiento de tus datos, y a reclamar ante la autoridad de control (en España, la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>). Como la app no guarda datos personales en nuestros servidores, para los datos de publicidad puedes gestionar tu consentimiento desde la app o dirigirte a Google. Para cualquier otra petición, escribe al correo indicado arriba.</p>
+
+    <h2><small>9</small>Cambios en esta política</h2>
+    <p>Si cambiamos esta política, publicaremos la nueva versión en esta misma página con su fecha de actualización.</p>
+  </section>
+
+  <hr>
+
+  <section class="lang-block" id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 30 September 2026</p>
+    <div class="summary"><p><strong>In short:</strong> the tuner listens to the microphone only to detect the note and never records or sends your audio. The app has no accounts and does not collect your personal data. Ads are served by Google AdMob, which may use device data according to your consent. If you buy the ad-free version, payment is handled by Google Play.</p></div>
+
+    <h2><small>1</small>Who is responsible</h2>
+    <p>This policy applies to the Android app <strong>Pro Chromatic Tuner</strong> ("the app"), published by its independent developer. For any privacy question, contact:</p>
+    <p class="contact"><code id="mail-en">ausiasmf@gmail.com</code><button type="button" data-copy="mail-en">Copy</button></p>
+
+    <h2><small>2</small>Microphone</h2>
+    <p>The app asks for microphone permission because it needs it to tune. Sound is analysed in real time and only on your phone to calculate the frequency and note. <strong>Audio is never recorded, stored or sent</strong> to any server, ours or anyone else's. You can revoke the permission at any time in Android settings.</p>
+
+    <h2><small>3</small>Data stored on your device</h2>
+    <p>The app stores your preferences on your own device: display mode (compass or path), A4 reference, Hz margin, note naming style and whether you bought the ad-free version. This data never leaves your phone and is deleted when you uninstall the app.</p>
+
+    <h2><small>4</small>Advertising (Google AdMob)</h2>
+    <p>The free version shows ads from <strong>Google AdMob</strong>, a service of Google LLC. To serve and measure ads and prevent fraud, Google's SDK may collect data such as the device advertising ID, IP address, approximate location, device model and ad interactions.</p>
+    <ul>
+      <li>If you are in the European Economic Area, the UK or Switzerland, the app asks for your consent the first time you open it, using Google's consent tool. Without consent, only non-personalised or limited ads are shown.</li>
+      <li>You can change your choice at any time from <strong>Settings → Privacy &amp; ads</strong> inside the app.</li>
+      <li>You can also reset or delete your advertising ID in Android settings (Google → Ads).</li>
+    </ul>
+    <p>More information: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2><small>5</small>"Remove ads" purchase</h2>
+    <p>The purchase is made through <strong>Google Play</strong>, which handles the payment. We never receive or store your card or payment account details; the app only receives Google's confirmation that the purchase exists, in order to remove ads.</p>
+
+    <h2><small>6</small>What we don't do</h2>
+    <p>The app has no sign-up or user accounts, does not access your contacts, photos, files or precise location, and does not sell personal data to anyone.</p>
+
+    <h2><small>7</small>Children</h2>
+    <p>The app is not directed at children under 13 and does not knowingly collect data from them.</p>
+
+    <h2><small>8</small>Your rights</h2>
+    <p>Under the GDPR you have the right to access, rectify, erase and object to the processing of your data, and to complain to a supervisory authority. Since the app keeps no personal data on our servers, you can manage advertising consent from within the app or contact Google. For any other request, write to the address above.</p>
+
+    <h2><small>9</small>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be published on this same page with its update date.</p>
+  </section>
+</div>
+
+<script>
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.dataset.copy);
+      var done = function () { var t = btn.textContent; btn.textContent = '✓'; setTimeout(function () { btn.textContent = t; }, 1500); };
+      var fallback = function () { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+      if (navigator.clipboard) navigator.clipboard.writeText(el.textContent).then(done, fallback); else fallback();
+    });
+  });
+</script>
+</body>
+</html>
